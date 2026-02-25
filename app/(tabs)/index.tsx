@@ -1,40 +1,20 @@
 import { StatusBar } from "expo-status-bar";
-import { Image, StyleSheet, Text, View } from "react-native";
+import { Image, Text, View } from "react-native";
+import { globalStyles } from "../../assets/css/style";
 
 export default function Index() {
   return (
-    <View style={styles.container}>
-      {/* 1. untuk mengubah text nama dan nim */}
-      <Text style={styles.text}>
-        Halo, saya HOLIKRISTIN BR GINTING - 2405102019
-      </Text>
+    <View style={globalStyles.container}>
+      <Text style={globalStyles.text}>Halo, saya HOLIKRISTIN BR GINTING</Text>
 
-      {/* 2. untuk menambahkan gambar */}
+      <Text style={globalStyles.nim}>2405102019</Text>
+
       <Image
         source={require("../../assets/profil.jpeg")}
-        style={styles.image}
+        style={globalStyles.image}
       />
 
       <StatusBar style="auto" />
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    // 3. untuk mengubah warna background
-    backgroundColor: "#f0f8ff",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  text: {
-    fontSize: 20,
-    fontWeight: "bold",
-    marginBottom: 20,
-  },
-  image: {
-    width: 200,
-    height: 200,
-  },
-});
