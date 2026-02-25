@@ -11,7 +11,7 @@ export default function Index() {
 
       {/* 2. untuk menambahkan gambar */}
       <Image
-        source={require("../../assets/images/profil.jpeg")}
+        source={require("../../assets/profil.jpeg")}
         style={styles.image}
       />
 
